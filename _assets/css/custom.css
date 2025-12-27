@@ -1,0 +1,98 @@
+/* Bigger dots only for this carousel */
+.testimonial-carousel .owl-dots .owl-dot span {
+    width: 14px;      /* try 16–18px if you want bigger */
+    height: 14px;
+  }
+
+#footer .container .row div p {
+  font-size: .8rem;
+  color: #A8A8A8;
+}
+
+#footer .container .row div .footer-link {
+  font-size: .8rem;
+  line-height: 1.5;
+  color: #A8A8A8;
+}
+
+.pt-150 {
+  padding-top: 150px;
+}
+
+.my-100 {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.mt-67 {
+  margin-top: 67px;
+}
+
+.fs-24 {
+  font-size: 24px;
+}
+
+.lh-2 {
+  line-height: 2;
+}
+
+.lh-1 {
+  line-height: 1;
+} 
+
+.lh-1-2 {
+  line-height: 1.2;
+}
+
+.btn {
+  border-radius: 8px;
+  padding-right: 25px;
+  padding-left: 25px;
+}
+
+.py-75 {
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.border-color-primary {
+  border-color: #CFA756
+}
+
+.footer-link-hover:hover {
+  color: #CFA756 !important;
+}
+.tracking-wide	{
+  letter-spacing: 0.025em;
+}
+
+.owl-carousel.nav-inside.nav-bottom .owl-nav {
+  bottom: 10px !important;
+}
+
+html, body, #main {
+  text-wrap: pretty !important;
+  -webkit-font-smoothing: antialiased;
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: .5px;
+} 
+
+.footer-menu-padding li {
+  padding-right: 0;
+  padding-left: 0 !important;
+}
+
+.privacy-policy h2, .modal-content h2 {
+  font-size: 20px;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.home-masthead-content h1, .home-masthead-content p {
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}

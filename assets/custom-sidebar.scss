@@ -1,0 +1,247 @@
+/* Custom Sidebar Styling to Match HTML Theme */
+
+.sidebar {
+    background: #fff;
+    padding: 0;
+}
+
+/* Search Form Styling */
+.sidebar .search-form .input-group {
+    margin-bottom: 1rem;
+    padding-bottom: 0.25rem;
+}
+
+.sidebar .search-form .form-control {
+    border-right: none;
+    font-size: 0.875rem;
+}
+
+.sidebar .search-form .btn {
+    border-left: none;
+    background-color: #343a40;
+    border-color: #343a40;
+    padding: 0.5rem;
+}
+
+.sidebar .search-form .btn:hover {
+    background-color: #23272b;
+    border-color: #1d2124;
+}
+
+/* Categories Styling */
+.sidebar .styled-categories-widget h5,
+.sidebar h5.font-weight-semi-bold {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    font-size: 1.125rem;
+    color: #333;
+}
+
+.sidebar .nav-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2.5rem;
+}
+
+.sidebar .nav-list .nav-item {
+    margin-bottom: 0;
+}
+
+.sidebar .nav-list .nav-link {
+    padding: 0.5rem 0;
+    color: #666;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #f0f0f0;
+    transition: color 0.2s ease;
+}
+
+.sidebar .nav-list .nav-link:hover {
+    color: #333;
+    text-decoration: none;
+}
+
+.sidebar .nav-list .nav-link.active {
+    color: #007bff;
+    font-weight: 500;
+}
+
+/* Subcategories */
+.sidebar .nav-list ul {
+    margin-left: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar .nav-list ul .nav-link {
+    padding: 0.25rem 0;
+    font-size: 0.9rem;
+    border-bottom: none;
+}
+
+/* Popular/Recent Tabs */
+.sidebar .tabs-dark {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+.sidebar .tabs-dark .nav-tabs {
+    border-bottom: 2px solid #dee2e6;
+    margin-bottom: 1rem;
+}
+
+.sidebar .tabs-dark .nav-tabs .nav-link {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: transparent;
+    color: #666;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sidebar .tabs-dark .nav-tabs .nav-link.active,
+.sidebar .tabs-dark .nav-tabs .nav-link.show {
+    background: transparent;
+    border-bottom: 2px solid #333;
+    color: #333;
+    margin-bottom: -2px;
+}
+
+/* Simple Post List */
+.sidebar .simple-post-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar .simple-post-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar .simple-post-list li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.sidebar .simple-post-list .post-image {
+    flex-shrink: 0;
+    margin-right: 1rem;
+}
+
+.sidebar .simple-post-list .img-thumbnail {
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.sidebar .simple-post-list .img-thumbnail img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.sidebar .simple-post-list .post-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.sidebar .simple-post-list .post-info a {
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+.sidebar .simple-post-list .post-info a:hover {
+    color: #007bff;
+}
+
+.sidebar .simple-post-list .post-meta {
+    font-size: 0.75rem;
+    color: #999;
+    margin-top: 0.25rem;
+}
+
+/* About Section */
+.sidebar .about-widget p,
+.sidebar p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* Widget Spacing */
+.sidebar .widget {
+    margin-bottom: 2rem;
+}
+
+.sidebar .widget:last-child {
+    margin-bottom: 0;
+}
+
+/* Text Utilities */
+.sidebar .text-1 {
+    font-size: 0.875rem;
+}
+
+.sidebar .font-weight-semi-bold {
+    font-weight: 600;
+}
+
+/* Tab Content */
+.sidebar .tab-content {
+    padding-top: 0;
+}
+
+.sidebar .tab-pane {
+    display: none;
+}
+
+.sidebar .tab-pane.active {
+    display: block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        margin-top: 2rem;
+    }
+    
+    .sidebar .simple-post-list li {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .sidebar .simple-post-list .post-image {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Default thumbnail styling when no featured image */
+.sidebar .simple-post-list .default-thumbnail {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 0.7rem;
+}
